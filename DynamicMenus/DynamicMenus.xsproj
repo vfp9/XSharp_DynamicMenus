@@ -9,23 +9,61 @@
     <AssemblyName>DynamicMenus</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <Dialect>FoxPro</Dialect>
-    <Allowdot>True</Allowdot>
-    <NamedArgs>True</NamedArgs>
+    <Allowdot>true</Allowdot>
+    <NamedArgs>false</NamedArgs>
     <OutputName>DynamicMenus</OutputName>
     <StartupObject />
-    <LB>True</LB>
-    <AllowOldStyleAssignments>True</AllowOldStyleAssignments>
-    <InitLocals>True</InitLocals>
-    <MemVar>False</MemVar>
-    <Undeclared>False</Undeclared>
+    <LB>true</LB>
+    <AllowOldStyleAssignments>true</AllowOldStyleAssignments>
+    <InitLocals>true</InitLocals>
+    <MemVar>true</MemVar>
+    <Undeclared>true</Undeclared>
     <Fox1>True</Fox1>
-    <Fox2>True</Fox2>
-    <EnforceOverride>True</EnforceOverride>
+    <Fox2>true</Fox2>
+    <EnforceOverride>false</EnforceOverride>
     <Vo15>true</Vo15>
     <Vo9>true</Vo9>
+    <AZ>false</AZ>
+    <CS>false</CS>
+    <INS>true</INS>
+    <NoStandardDefs>false</NoStandardDefs>
+    <NS>false</NS>
+    <OVF>false</OVF>
+    <Unsafe>true</Unsafe>
+    <EnforceSelf>false</EnforceSelf>
+    <ModernSyntax>false</ModernSyntax>
+    <IncludePaths />
+    <StandardDefs />
+    <Vo1>false</Vo1>
+    <Vo2>true</Vo2>
+    <Vo3>true</Vo3>
+    <Vo4>true</Vo4>
+    <Vo5>true</Vo5>
+    <Vo6>true</Vo6>
+    <Vo7>true</Vo7>
+    <Vo8>false</Vo8>
+    <Vo10>true</Vo10>
+    <Vo11>false</Vo11>
+    <Vo12>false</Vo12>
+    <Vo13>true</Vo13>
+    <Vo14>true</Vo14>
+    <Vo16>true</Vo16>
+    <Fox3>true</Fox3>
+    <Vo17>false</Vo17>
+    <Xpp1>false</Xpp1>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
     <PlatformTarget>AnyCPU</PlatformTarget>
+    <AssemblyOriginatorKeyFile />
+    <CommandLineOption />
+    <NoWarn>XS9073,XS9043</NoWarn>
+    <DocumentationFile />
+    <PPO>false</PPO>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <SignAssembly>false</SignAssembly>
+    <DelaySign>false</DelaySign>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <WarningsAsErrors />
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -41,26 +79,61 @@
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Drawing" />
     <Reference Include="System.Windows.Forms" />
-    <Reference Include="XSharp.Core">
+    <Reference Include="XSharp.Core, Version=3.0.0.0, Culture=neutral, PublicKeyToken=ed555a0467764586">
       <Name>XSharp.Core</Name>
-      <SpecificVersion>False</SpecificVersion>
       <AssemblyName>XSharp.Core.dll</AssemblyName>
+      <SpecificVersion>False</SpecificVersion>
       <Private>True</Private>
-      <HintPath>D:\Program Files (x86)\XSharp\XSharp\Assemblies\XSharp.Core.dll</HintPath>
+      <HintPath>packages\XSharp.Core.3.1.0\lib\net47\XSharp.Core.dll</HintPath>
     </Reference>
-    <Reference Include="XSharp.RT">
+    <Reference Include="XSharp.Data, Version=3.0.0.0, Culture=neutral, PublicKeyToken=ed555a0467764586">
+      <Name>XSharp.Data</Name>
+      <AssemblyName>XSharp.Data.dll</AssemblyName>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+      <HintPath>packages\XSharp.RT.3.1.0\lib\net47\XSharp.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="XSharp.MacroCompiler, Version=3.0.0.0, Culture=neutral, PublicKeyToken=ed555a0467764586">
+      <Name>XSharp.MacroCompiler</Name>
+      <AssemblyName>XSharp.MacroCompiler.dll</AssemblyName>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+      <HintPath>packages\XSharp.RT.3.1.0\lib\net47\XSharp.MacroCompiler.dll</HintPath>
+    </Reference>
+    <Reference Include="XSharp.Rdd, Version=3.0.0.0, Culture=neutral, PublicKeyToken=ed555a0467764586">
+      <Name>XSharp.Rdd</Name>
+      <AssemblyName>XSharp.RDD.dll</AssemblyName>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+      <HintPath>packages\XSharp.RT.3.1.0\lib\net47\XSharp.RDD.dll</HintPath>
+    </Reference>
+    <Reference Include="XSharp.RT, Version=3.0.0.0, Culture=neutral, PublicKeyToken=ed555a0467764586">
       <Name>XSharp.RT</Name>
-      <SpecificVersion>False</SpecificVersion>
       <AssemblyName>XSharp.RT.dll</AssemblyName>
-      <Private>True</Private>
-      <HintPath>D:\Program Files (x86)\XSharp\XSharp\Assemblies\XSharp.RT.dll</HintPath>
-    </Reference>
-    <Reference Include="XSharp.VFP">
-      <Name>XSharp.VFP</Name>
       <SpecificVersion>False</SpecificVersion>
-      <AssemblyName>XSharp.VFP.dll</AssemblyName>
       <Private>True</Private>
-      <HintPath>D:\Program Files (x86)\XSharp\XSharp\Assemblies\XSharp.VFP.dll</HintPath>
+      <HintPath>packages\XSharp.RT.3.1.0\lib\net47\XSharp.RT.dll</HintPath>
+    </Reference>
+    <Reference Include="XSharp.RT.Debugger, Version=3.0.0.0, Culture=neutral, PublicKeyToken=ed555a0467764586">
+      <Name>XSharp.RT.Debugger</Name>
+      <AssemblyName>XSharp.RT.Debugger.dll</AssemblyName>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+      <HintPath>packages\XSharp.RT.3.1.0\lib\net47\XSharp.RT.Debugger.dll</HintPath>
+    </Reference>
+    <Reference Include="XSharp.VFP, Version=3.0.0.0, Culture=neutral, PublicKeyToken=ed555a0467764586">
+      <Name>XSharp.VFP</Name>
+      <AssemblyName>XSharp.VFP.dll</AssemblyName>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+      <HintPath>packages\XSharp.VFP.3.1.0\lib\net47\XSharp.VFP.dll</HintPath>
+    </Reference>
+    <Reference Include="XSharp.VFP.UI, Version=3.0.0.0, Culture=neutral, PublicKeyToken=ed555a0467764586">
+      <Name>XSharp.VFP.UI</Name>
+      <AssemblyName>XSharp.VFP.UI.dll</AssemblyName>
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+      <HintPath>packages\XSharp.VFP.3.1.0\lib\net47\XSharp.VFP.UI.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
@@ -86,9 +159,13 @@
       <Generator>ResXFileCodeGenerator</Generator>
       <SubType>Designer</SubType>
     </EmbeddedResource>
+    <None Include="Compiler Options.md" />
+    <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
     </None>
+    <None Include="README.md" />
+    <None Include="README_En.md" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Properties\" />
@@ -111,6 +188,12 @@
   <ItemGroup>
     <EmbeddedResource Include="frmMenuBuilder.zh-CN.resx">
       <DependentUpon>frmMenuBuilder.prg</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.zh-CN.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
     </EmbeddedResource>
   </ItemGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
