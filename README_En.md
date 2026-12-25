@@ -11,5 +11,5 @@ This repository is an attempt to rewrite one of the [.NET Samples for Visual Fox
 
 ## Development Environments：
 1. [VS IDE 2022 Community](https://visualstudio.microsoft.com/vs/)
-2. [X#](https://xsharp.eu/) Ver:2.21.0.5
+2. [X#](https://xsharp.eu/) Ver:3.1
 3. .NET Framework 4.8
